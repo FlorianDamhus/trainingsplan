@@ -1,5 +1,5 @@
 // Offline-Cache. Bei Änderungen an der App VERSION erhöhen.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = 'trainingsplan-' + VERSION;
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'zxing.min.js'];
 
